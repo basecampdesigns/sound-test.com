@@ -1,0 +1,118 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "close": "Close",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "play": "Play",
+    "pause": "Pause",
+    "stop": "Stop",
+    "record": "Record",
+    "volume": "Volume",
+    "frequency": "Frequency",
+    "tempo": "Tempo",
+    "start": "Start",
+    "reset": "Reset"
+  },
+  "navigation": {
+    "home": "Home",
+    "headphones": "Headphones",
+    "microphone": "Microphone",
+    "generator": "Generator",
+    "tuner": "Tuner",
+    "metronome": "Metronome",
+    "recorder": "Recorder",
+    "hearingCheck": "Hearing Check",
+    "troubleshooter": "Troubleshooter",
+    "guides": "Guides",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "about": "About"
+  },
+  "headphones": {
+    "title": "Headphone Tests",
+    "description": "Test your headphones with various audio tests",
+    "leftRight": "Left/Right Test",
+    "balance": "Balance Test",
+    "frequency": "Frequency Response",
+    "noise": "Noise Test",
+    "phase": "Phase Test",
+    "surround": "Surround Sound"
+  },
+  "microphone": {
+    "title": "Microphone Tests",
+    "description": "Test your microphone and audio input",
+    "meter": "Level Meter",
+    "loopback": "Loopback Test",
+    "latency": "Latency Test",
+    "recorder": "Quick Recorder"
+  },
+  "generator": {
+    "title": "Tone Generator",
+    "description": "Generate tones, noise, and sweeps",
+    "tone": "Tone",
+    "noise": "Noise",
+    "sweep": "Sweep"
+  },
+  "tuner": {
+    "title": "Chromatic Tuner",
+    "description": "Tune your instruments with precision",
+    "note": "Note",
+    "frequency": "Frequency",
+    "cents": "Cents"
+  },
+  "metronome": {
+    "title": "Metronome",
+    "description": "Keep time with precision",
+    "bpm": "BPM",
+    "tap": "Tap Tempo",
+    "timeSignature": "Time Signature"
+  },
+  "recorder": {
+    "title": "Audio Recorder",
+    "description": "Record audio locally in your browser",
+    "record": "Record",
+    "playback": "Playback",
+    "export": "Export"
+  },
+  "hearingCheck": {
+    "title": "Hearing Check",
+    "description": "Interactive hearing test (not medical)",
+    "disclaimer": "This is not a medical test. For entertainment purposes only.",
+    "startTest": "Start Test",
+    "canYouHear": "Can you hear this tone?",
+    "yes": "Yes",
+    "no": "No"
+  },
+  "troubleshooter": {
+    "title": "Audio Troubleshooter",
+    "description": "Diagnose and fix audio issues",
+    "selectIssue": "Select an issue",
+    "noSound": "No sound",
+    "micNotWorking": "Microphone not working",
+    "echo": "Echo or feedback",
+    "distortion": "Distorted audio",
+    "latency": "Audio latency"
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "description": "Your privacy is important to us",
+    "clientSide": "All audio processing happens in your browser",
+    "noUploads": "No audio files are uploaded to our servers",
+    "noTracking": "We don't track your audio data"
+  },
+  "about": {
+    "title": "About Sound Test",
+    "description": "Learn more about our audio testing tools",
+    "openSource": "Open source audio testing platform",
+    "privacyFirst": "Privacy-first design",
+    "browserBased": "100% browser-based"
+  }
+}

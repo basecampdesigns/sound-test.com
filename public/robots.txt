@@ -1,0 +1,29 @@
+User-agent: *
+Allow: /
+
+# Disallow admin and private areas
+Disallow: /admin/
+Disallow: /api/
+Disallow: /_next/
+Disallow: /private/
+
+# Allow important pages
+Allow: /
+Allow: /headphones
+Allow: /microphone
+Allow: /generator
+Allow: /tuner
+Allow: /metronome
+Allow: /recorder
+Allow: /hearing-check
+Allow: /troubleshooter
+Allow: /guides/
+Allow: /privacy
+Allow: /terms
+Allow: /about
+
+# Sitemap location
+Sitemap: https://sound-test.com/sitemap.xml
+
+# Crawl delay (optional)
+Crawl-delay: 1
